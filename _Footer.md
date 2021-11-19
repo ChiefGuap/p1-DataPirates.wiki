@@ -30,10 +30,25 @@
 
 <details>
 <summary>This is where we clone, build, and test our project in the pi terminal</summary>
+
     + Commands bellow install maven
         + $ sudo apt update
         + $ sudo apt upgrade
         + $ sudo apt install maven
         + $ mvn -version
+
+    + Clone, build and test Java Web Application
+        + $ cd
+        + $ git https://github.com/ChiefGuap/p1-DataPirates.git
+        + $ cd p1-DataPirates
+        + $ mvn spring-boot:run
+
+- Test on localhost browser
+- localhost:8080
+</details>
+
+
+<details>
+<summary>Port Forwarding and Freedom Domain</summary>
 </details>
 
