@@ -73,3 +73,20 @@
            + (Hover over WiFi top right to get ip address or type command in terminal in pi for your Pi and set the home router to your pi)
 </details>
 
+<details>
+<summary>Creating your freenom domain and configuring it</summary>
+
+    + Make an Account on Freenom.com
+        + (Picture)
+    + Make sure to put .tk,  .ml, .ga, or .cf after your preferred Domain name for this to work
+        + (picure)
+    +  After choosing the domain, Purchase the domain for free for 12 months unless you want to pay for it
+        + (Picture)
+    + Configuring the Domain
+        + Name= blank
+        + Type = A
+        + TTL = 300
+        + Target = your public ip address
+        + (Picture)
+
+</details>
