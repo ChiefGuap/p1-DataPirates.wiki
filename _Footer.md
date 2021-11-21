@@ -47,8 +47,29 @@
 - localhost:8080
 </details>
 
+## Port Forwarding/ Freedom Domain 
+
+***
+[more in depth Port Forwarding/ Freenom Domain guide](https://docs.google.com/document/d/1V5rNx6chMuxRJuQa1g-LQkTK6S5RILFmSkFnxf5jhcc/edit?usp=sharing)
 
 <details>
-<summary>Port Forwarding and Freedom Domain</summary>
+<summary>accessing and configuring your router</summary>
+
+    + HOW to access router
+        + Log into Router by searching up 192.168.1.1
+        + enter username of router
+        + enter password of router
+
+    + How find port forwarding settings on router
+        + Port forwarding page is found under:  Advanced>advanced setup> port forwarding/ port forwarding trigger
+        +(May vary depending whether which Router you have)
+
+    + HOW to configure your router
+        + Set Service type/name to HTTP
+        + External Port to 80
+        + Internal port to 80
+        + Internal IP address to raspberry pi address
+
+           + (Hover over WiFi top right to get ip address or type command in terminal in pi for your Pi and set the home router to your pi)
 </details>
 
