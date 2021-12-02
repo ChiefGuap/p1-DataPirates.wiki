@@ -47,10 +47,23 @@
 - localhost:8080
 </details>
 
+## Prepare Java Web Application for Internet access
+<details>
+<summary>Enable Nginx to retrieve Java Web Application on external request (Reverse Proxy)!</summary>
+
+<code>
+server { listen 80;
+server_name csa.nighthawkcoders.cf; 
+location / {proxy_pass http://localhost:8080;
+}
+}
+</code>
+
+
 ## Port Forwarding/ Freedom Domain 
 
 ***
-[more in depth Port Forwarding/ Freenom Domain guide](https://docs.google.com/document/d/1V5rNx6chMuxRJuQa1g-LQkTK6S5RILFmSkFnxf5jhcc/edit?usp=sharing)
+[more in-depth Port Forwarding/ Freenom Domain guide](https://docs.google.com/document/d/1V5rNx6chMuxRJuQa1g-LQkTK6S5RILFmSkFnxf5jhcc/edit?usp=sharing)
 
 <details>
 <summary>accessing and configuring your router</summary>
