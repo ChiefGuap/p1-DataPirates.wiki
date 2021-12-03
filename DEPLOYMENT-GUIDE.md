@@ -2,7 +2,10 @@
 
 ***
 
-[Direction for dropdown](https://dev.to/asyraf/how-to-add-dropdown-in-markdown-o78)
+#Frequency
+- Every Friday at 9 pm, The Deployment manager will git pull all the commits from the teammates.
+
+- The only exception is right before a presentation or team grading day so the teacher and class will be able to access our latest version of our project from our website link.
 
 ## Setting Up the Java Web Application
 
@@ -105,7 +108,4 @@ location / {proxy_pass http://localhost:8080;
 </details>
 
 
-#Frequency
-- Every Friday at 9 pm, The Deployment manager will git pull all the commits from the teammates.
 
-- The only exception is right before a presentation or team grading day so the teacher and class will be able to access our latest version of our project from our website link.
