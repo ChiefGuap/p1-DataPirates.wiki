@@ -2,7 +2,7 @@
 
 ***
 
-#Frequency
+# Frequency
 - Every Friday at 9 pm, The Deployment manager will git pull all the commits from the teammates.
 
 - The only exception is right before a presentation or team grading day so the teacher and class will be able to access our latest version of our project from our website link.
