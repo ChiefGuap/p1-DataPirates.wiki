@@ -44,10 +44,11 @@
         + $ cd
         + $ git https://github.com/ChiefGuap/p1-DataPirates.git
         + $ cd p1-DataPirates
-        + $ mvn spring-boot:run
+        + $ sudo mvn package
 
 - Test on localhost browser
-- localhost:8080
++ $ sudo java -jar /home/pi/p1-DataPirates/target/p1-DataPirates-0.0.1-SNAPSHOT.jar
+- localhost:8081
 </details>
 
 ## Prepare Java Web Application for Internet access
