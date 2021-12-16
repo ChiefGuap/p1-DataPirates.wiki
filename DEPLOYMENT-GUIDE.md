@@ -7,6 +7,18 @@
 
 - The only exception is right before a presentation or team grading day so the teacher and class will be able to access our latest version of our project from our website link.
 
+# updating the rpi and deployment
+
+- cd p1-DataPirates
+
+- Sudo git pull
+
+- sudo mvn package
+
+- java -jar nighthawk_csa/target/csa-0.0.1-SNAPSHOT.jar
+
+
+
 ## Setting Up the Java Web Application
 
 ***
