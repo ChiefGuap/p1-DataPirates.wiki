@@ -13,6 +13,8 @@
 
 - Sudo git pull
 
+- If sudo git pull doesn't work, type in sudo git stash and then perform sudo git pull
+
 - sudo mvn package
 
 - java -jar nighthawk_csa/target/csa-0.0.1-SNAPSHOT.jar
