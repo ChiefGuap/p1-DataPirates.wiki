@@ -1,7 +1,7 @@
 ### Competency means some or all of the following
 *******************
-1. Wikis, Jekyll, or other illustrations showing experience
-1. Running code from within your project
+1. Wikis, [Jekyll](https://chiefguap.github.io/p1-DataPirates/), or other illustrations showing experience
+1. [Running code from within your project](https://movietalk.nighthawkcodingsociety.com)
 1. Correct vocabulary used in explanations
 
 
