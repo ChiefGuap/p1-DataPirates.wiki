@@ -47,17 +47,17 @@ public double avg(){
 }
 ```
 * this Keyword
-'''
+```
     public average(int[] values){
         this.values = values;
     }
-'''
+```
 * main method, tester methods
-'''
+```
     public static void main(String[] args){
         System.out.println("Hello World!");
     }
-'''
+```
 * Inheritance, extends
 ```
     public class method_for extends gcf{
