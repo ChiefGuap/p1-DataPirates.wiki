@@ -27,12 +27,53 @@
 * Accessor methods, relationship to getter
 * Mutator methods, relationship to setter, describe void return type
 * Static variables, Class variables
+```
+    private String article_name;
+    private int rating;
+    private int review_total;
+```
 * Static methods, Class methods
+```
+public double avg(){
+        //create sum variable
+        double valsum = 0;
+        //sum of array
+        for (int x = 0; x<this.values.length; x++){
+            valsum += this.values[x];
+        }
+        double valavg = valsum/this.values.length;
+        return valavg;
+    }
+}
+```
 * this Keyword
+'''
+    public average(int[] values){
+        this.values = values;
+    }
+'''
 * main method, tester methods
+'''
+    public static void main(String[] args){
+        System.out.println("Hello World!");
+    }
+'''
 * Inheritance, extends
+```
+    public class method_for extends gcf{
+```
 * Subclass constructor, super Keyword
+    super(int num1, int num2);
 * Overloading a method, same name different parameters
+```
+    public int multiply(int x, int y){
+        return x * y;
+    }
+
+        public double multiply(double x, double y){
+        return x * y;
+    }
+```
 * Overriding a method, same signature of a method
 * Abstract Class, Abstract Method
 * Object superclass methods: toString(), compare(), clone()
