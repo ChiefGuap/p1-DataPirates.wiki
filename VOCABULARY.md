@@ -41,7 +41,7 @@
 
 ### List of tech terms required to show PBL year-to-date competency
 *******************
-* Web API, REST, FETCH, Async, Request, Response
-* CRUD
+* [Web API](https://movietalk.nighthawkcodingsociety.com/sam_api), REST, FETCH, Async, Request, Response
+* [CRUD](https://movietalk.nighthawkcodingsociety.com/ar2022/admin)
 
 
