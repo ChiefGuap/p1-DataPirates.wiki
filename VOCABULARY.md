@@ -23,6 +23,22 @@
 * nested loops
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 * Creating a Class, describe Naming Conventions
+```
+public class method_for gcf{
+
+    //variables
+    private int x;
+    private int num1;
+    private int num2;
+    private int gcf;
+
+    //constructor
+    public method_for(int num1, int num2) {
+        this.num1 = num1;
+        this.num2 = num2;
+        this.gcf = gcf;
+    }
+```
 * Constructor, describe why there is no return
 * Accessor methods, relationship to getter
 * Mutator methods, relationship to setter, describe void return type
@@ -60,7 +76,7 @@ public double avg(){
 ```
 * Inheritance, extends
 ```
-    public class method_for extends gcf{
+public class method_for extends gcf{
 ```
 * Subclass constructor, super Keyword
     super(int num1, int num2);
@@ -76,6 +92,46 @@ public double avg(){
 ```
 * Overriding a method, same signature of a method
 * Abstract Class, Abstract Method
+```
+package com.example.sping_portfolio.Minilab.Minilab4.Dylan;
+
+//imports
+import java.util.ArrayList;
+import lombok.Getter;
+import java.time.Duration;
+import java.time.Instant;
+
+@Getter
+abstract class gcf {
+
+    //variables
+    Duration timeElapsed;
+
+    //creates list of factors
+    public ArrayList<Integer> factor(int num){
+        //creates factor storing array
+        ArrayList<Integer> factors = new ArrayList<Integer>(2);
+
+        //checks for factors
+        for(int i = 1; i<=num; i++)
+            if(num % i == 0){
+                factors.add(i);
+            }
+        return factors;
+    }
+
+    //requires findgcf method for all gcf classes
+    public abstract int findgcf();
+
+    //requires getmethod method for all gcf classes
+    public abstract String getMethod();
+
+    //return runtime
+    public int getTimeElapsed() {
+        return timeElapsed.getNano();
+    }
+}
+```
 * Object superclass methods: toString(), compare(), clone()
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 * Polymorphism: any of overloading, overriding, late binding
