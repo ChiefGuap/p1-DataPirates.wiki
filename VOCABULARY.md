@@ -133,6 +133,12 @@ abstract class gcf {
 }
 ```
 * Object superclass methods: toString(), compare(), clone()
+```
+public static void main(String[] args){
+    int number = 20;
+    System.out.println(number.toString());
+}
+```
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 * Polymorphism: any of overloading, overriding, late binding
 
