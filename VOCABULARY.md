@@ -360,10 +360,56 @@ Animal dogAnimal = new Dog();
 dogAnimal.makeNoise();
 ```
 * Polymorphism: any of overloading, overriding, late binding
+```
+    @Override
+        //a recursive function runs itself until its base case is reached
+        public int findgcf() {
+            //base case
+            if (this.num1 % check == 0 && this.num2 % check == 0) {
+            return check;
+            }
+
+            //run function
+            this.check --;
+            return findgcf();
+         }
+
+    @Override
+    public int findgcf() {
+        //loops for length of smaller number
+        for(int i = 1; i <= this.num1 && i <= this.num2; i++){
+            //checks number, if number is a common divisor or both it is stored as gcf
+            //larger common divisors replace the previous
+            //greatest common divisor is the last ocmmon divisor to be entered as gcf
+            if(num1 % i == 0 && num2 % i ==0){
+                this.gcf = i;
+            }
+        }
+
+        //important to return gcf after loop finishes so every value can be checked
+        //prevents premature ending of the loop
+        return gcf;
+    }
+
+     @Override
+     public int findgcf() {
+        //creates a list of every factor for each of the values
+        ArrayList<Integer> factor1 = factor(this.num1);
+        ArrayList<Integer> factor2 = factor(this.num2);
+
+        //stops loop when num1 = num2
+        while(this.num1 != this.num2){
+            //subtracts smaller number from larger number, loops until numbers are equal
+            if (num1 > num2){
+                num1 -= num2;
+            }
+            else{
+                num2 -= num1;
+            }
+        }
+```
 
 ### List of tech terms required to show PBL year-to-date competency
 *******************
 * [Web API](https://movietalk.nighthawkcodingsociety.com/sam_api), REST, FETCH, Async, Request, Response
 * [CRUD](https://movietalk.nighthawkcodingsociety.com/ar2022/admin)
-
-
