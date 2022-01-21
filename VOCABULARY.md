@@ -74,6 +74,16 @@ public class SimpleTesting{
 }
 ```
 * Comparing Strings
+```
+class Teststringcomparison{  
+ public static void main(String args[]){  
+   String s1="techtalking";  
+   String s2="TECHTALKING";  
+  
+   System.out.println(s1.equals(s2));//false  
+   System.out.println(s1.equalsIgnoreCase(s2));//true  
+ }  
+}  
 * Comparing Objects
 * for loop, enhanced for loop
 * while loop versus do while loop
