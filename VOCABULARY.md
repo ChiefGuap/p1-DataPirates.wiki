@@ -108,7 +108,6 @@ class Teststringcomparison{
 * Comparing Objects
 * for loop, enhanced for loop
 ```
-
     for (int i = 0; i < array.length; i++) {
         System.out.println(array[i]);
 
@@ -117,6 +116,16 @@ class Teststringcomparison{
 }
 ```
 * while loop versus do while loop
+```
+   while (count < 11) {
+        System.out.println("Count is: " + count);
+        count++;
+    }
+    do {
+        System.out.println("Count is: " + count);
+        count++;
+    } while (count < 11);
+```
 * nested loops
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 * Creating a Class, describe Naming Conventions
