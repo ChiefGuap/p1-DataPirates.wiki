@@ -181,8 +181,6 @@ public class method_for gcf{
         this.num2 = num2;
         this.gcf = gcf;
     }
-```
-```
 * Constructor, describe why there is no return
 ```
 //constructor
@@ -249,6 +247,20 @@ public class method_for extends gcf{
     }
 ```
 * Overriding a method, same signature of a method
+```
+    @Override
+    //a recursive function runs itself until its base case is reached
+    public int findgcf() {
+        //base case
+        if (this.num1 % check == 0 && this.num2 % check == 0) {
+            return check;
+        }
+
+        //run function
+        this.check --;
+        return findgcf();
+    }
+```
 * Abstract Class, Abstract Method
 ```
 package com.example.sping_portfolio.Minilab.Minilab4.Dylan;
