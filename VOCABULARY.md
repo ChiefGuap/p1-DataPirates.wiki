@@ -24,7 +24,7 @@
 ```
 * Wrapper Classes, why wrap int, double
 ```
-        ArrayList<Integer> factor1 = factor(this.num1);
+    ArrayList<Integer> factor1 = factor(this.num1);
 ```
 * Concatenation, rules on mixed type Concatenation
 ```
