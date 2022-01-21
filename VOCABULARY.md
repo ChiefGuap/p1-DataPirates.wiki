@@ -36,8 +36,6 @@ System.out.println(myString);
 * Math class, specifically Random usage
 ```
     double random = Math.random();
-```
-```
 import java.lang.Math; //importing Math class in Java
 class MyClass {
   int randomWithRange(int min, int max){   //defining method for a random number generator
