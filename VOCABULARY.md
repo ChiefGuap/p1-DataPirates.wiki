@@ -48,6 +48,19 @@ public class TestNum
 ```
 * Truth Tables
 * De Morgan's Law
+```
+public class Test1
+// They show how to handle the negation of a complex conditional, which is a conditional statement with more than one condition joined by an and (&&) or or (||), such as (x < 3) && (y > 2).
+{
+   public static void main(String[] args)
+   {
+     int x = 2;
+     int y = 3;
+     if (!(x < 3 || y > 2)) System.out.println("first case");
+     else System.out.println("second case");
+   }
+}
+```
 * Comparing Numbers
 * Comparing Strings
 * Comparing Objects
