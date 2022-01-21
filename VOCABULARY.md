@@ -147,6 +147,10 @@ int weeks = 3;
       }
 ```
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+```
+    for (int i=0 ;i<n; i++){
+    - big o = n
+```
 * Creating a Class, describe Naming Conventions
 
 public class method_for gcf{
