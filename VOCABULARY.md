@@ -171,7 +171,21 @@ public class method_for gcf{
 ```
 ```
 * Constructor, describe why there is no return
+```
+//constructor
+public method_for(int num1, int num2) {
+    this.num1 = num1;
+    this.num2 = num2;
+    this.gcf = gcf;
+}
+```
 * Accessor methods, relationship to getter
+```
+@Getter does the accessor methods automatically
+    public String getMake(){
+        return make;
+    }
+```
 * Mutator methods, relationship to setter, describe void return type
 * Static variables, Class variables
 ```
