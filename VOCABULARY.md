@@ -351,6 +351,8 @@ public static void main(String[] args){
 }
 ```
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+* // This is an example of a superclass with different objects and attributes
+* //and then we use a subclass that extends from the main class, having the same attributes from the superclass but can add more of its own statements and code. This is an example of Late binding. 
 ```
 public class Animal {
 
@@ -389,6 +391,7 @@ Animal dogAnimal = new Dog();
 
 dogAnimal.makeNoise();
 ```
+
 * Polymorphism: any of overloading, overriding, late binding
 * //An abstract class has multiple ways to do a function, in this case we use for while, and recursive loops to find a gcf
 * //The output and purpose is the same, however 
