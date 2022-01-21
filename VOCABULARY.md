@@ -8,8 +8,24 @@
 ### List of tech terms required to show FRQ year-to-date competency
 *******************
 * Casting, specifically for Division
+```
+    int num1 = 10;
+    int num2 = 5;
+
+    double dub1 = (double)num1;
+    double dub2 = (double)num2;
+
+    System.out.println(dub1 / dub2);
+```
 * Casting, specifically for Truncating or Rounding
+```
+    double dub1 = 9.999;
+    int int1 = (int)dub1;
+```
 * Wrapper Classes, why wrap int, double
+```
+        ArrayList<Integer> factor1 = factor(this.num1);
+```
 * Concatenation, rules on mixed type Concatenation
 * Math class, specifically Random usage
 ```
@@ -84,13 +100,14 @@ class Teststringcomparison{
    System.out.println(s1.equalsIgnoreCase(s2));//true  
  }  
 }  
+```
 * Comparing Objects
 * for loop, enhanced for loop
 * while loop versus do while loop
 * nested loops
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 * Creating a Class, describe Naming Conventions
-```
+
 public class method_for gcf{
 
     //variables
