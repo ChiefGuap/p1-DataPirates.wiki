@@ -62,6 +62,17 @@ public class Test1
 }
 ```
 * Comparing Numbers
+```
+public class SimpleTesting{ 
+    public static void main(String[] args) {
+        int a = 19;
+        int b = 18;
+        if(a==b) {
+            System.out.println("Both are equal");
+        }else System.out.println("Not equal");
+    }
+}
+```
 * Comparing Strings
 * Comparing Objects
 * for loop, enhanced for loop
