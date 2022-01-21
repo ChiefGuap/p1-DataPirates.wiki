@@ -194,11 +194,19 @@ public method_for(int num1, int num2) {
 * Accessor methods, relationship to getter
 ```
 @Getter does the accessor methods automatically
+
     public String getMake(){
         return make;
     }
 ```
 * Mutator methods, relationship to setter, describe void return type
+```
+   @Setter does mutator method automatically
+
+    public void setId(long id){
+        id = this.id;
+    }
+```
 * Static variables, Class variables
 ```
     private String article_name;
