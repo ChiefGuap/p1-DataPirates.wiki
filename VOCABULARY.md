@@ -29,6 +29,9 @@
 * Concatenation, rules on mixed type Concatenation
 * Math class, specifically Random usage
 ```
+    double random = Math.random();
+```
+```
 import java.lang.Math; //importing Math class in Java
 class MyClass {
   int randomWithRange(int min, int max){   //defining method for a random number generator
@@ -44,6 +47,13 @@ class MyClass {
 }
 ```
 * Compound Boolean Expression
+```
+    boolean hungry = true;
+    boolean hasfood = true;
+
+    if (hungry && hasfood){
+        System.out.println("eat");
+    }
 ```
 public class TestNum
 {
