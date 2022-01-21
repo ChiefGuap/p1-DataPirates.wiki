@@ -321,6 +321,44 @@ public static void main(String[] args){
 }
 ```
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+```
+public class Animal {
+
+    static Logger logger = LoggerFactory.getLogger(Animal.class);
+
+    public void makeNoise() {
+        logger.info("generic animal noise");
+    }
+
+    public void makeNoise(Integer repetitions) {
+        while(repetitions != 0) {
+            logger.info("generic animal noise countdown " + repetitions);
+            repetitions -= 1;
+        }
+    }
+}
+public class Dog extends Animal {
+
+    static Logger logger = LoggerFactory.getLogger(Dog.class);
+    
+    @Override
+    public void makeNoise() {
+        logger.info("woof woof!");
+    }
+
+}
+
+Animal animal = new Animal();
+
+// calling methods of animal object
+animal.makeNoise();
+animal.makeNoise(3);
+
+// assigning a dog object to reference of type Animal
+Animal dogAnimal = new Dog();
+
+dogAnimal.makeNoise();
+```
 * Polymorphism: any of overloading, overriding, late binding
 
 ### List of tech terms required to show PBL year-to-date competency
