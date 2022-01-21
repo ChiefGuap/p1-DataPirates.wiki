@@ -244,7 +244,9 @@ public double avg(){
 public class method_for extends gcf{
 ```
 * Subclass constructor, super Keyword
+```
     super(int num1, int num2);
+```
 * Overloading a method, same name different parameters
 ```
     public int multiply(int x, int y){
