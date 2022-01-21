@@ -73,6 +73,7 @@ public class TestNum
 ```
 
 * Truth Tables
+![truth tables](https://github.com/ChiefGuap/p1-DataPirates/blob/master/src/main/resources/static/images/truth%20tables.png)
 * De Morgan's Law
 ```
 public class Test1
