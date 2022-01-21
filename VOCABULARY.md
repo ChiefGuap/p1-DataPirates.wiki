@@ -107,7 +107,7 @@ class Teststringcomparison{
 ```
 * Comparing Objects
 * for loop, enhanced for loop
-'''
+```
 
     for (int i = 0; i < array.length; i++) {
         System.out.println(array[i]);
@@ -115,8 +115,7 @@ class Teststringcomparison{
     for (int value : array) {
         System.out.println(array);
 }
-}
-'''
+```
 * while loop versus do while loop
 * nested loops
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
