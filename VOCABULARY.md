@@ -166,7 +166,7 @@ int weeks = 3;
     - big o = n
 ```
 * Creating a Class, describe Naming Conventions
-
+```
 public class method_for gcf{
 
     //variables
