@@ -12,6 +12,17 @@
 * Wrapper Classes, why wrap int, double
 * Concatenation, rules on mixed type Concatenation
 * Math class, specifically Random usage
+```
+import java.lang.Math; //importing Math class in Java
+
+class MyClass { 
+  public static void main(String args[]) 
+  { 
+    double rand = Math.random(); // generating random number 
+    System.out.println("Random Number: " + rand);  // Output is different everytime this code is executed 
+  } 
+} 
+```
 * Compound Boolean Expression
 * Truth Tables
 * De Morgan's Law
