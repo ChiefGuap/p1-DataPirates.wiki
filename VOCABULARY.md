@@ -27,6 +27,12 @@
         ArrayList<Integer> factor1 = factor(this.num1);
 ```
 * Concatenation, rules on mixed type Concatenation
+```
+// This method acts on the first string and then takes the string to combine as a parameter:
+String myString = " I have decided to stick with love.;
+myString = myString.concat(" Hate is too great a burden to bear.");
+System.out.println(myString);
+```
 * Math class, specifically Random usage
 ```
     double random = Math.random();
