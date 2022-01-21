@@ -48,13 +48,6 @@ class MyClass {
 ```
 * Compound Boolean Expression
 ```
-    boolean hungry = true;
-    boolean hasfood = true;
-
-    if (hungry && hasfood){
-        System.out.println("eat");
-    }
-```
 public class TestNum
 {
    public static void main(String[] args)
@@ -72,6 +65,7 @@ public class TestNum
    }
 }
 ```
+
 * Truth Tables
 * De Morgan's Law
 ```
