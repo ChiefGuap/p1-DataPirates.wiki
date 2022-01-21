@@ -8,6 +8,8 @@
 ### List of tech terms required to show FRQ year-to-date competency
 *******************
 * Casting, specifically for Division
+// setting num1 and num2 to 10 and 5. 
+//double makes num1 and num2 a double so when we divide it can return a more specific number (decimal)
 ```
     int num1 = 10;
     int num2 = 5;
@@ -18,11 +20,13 @@
     System.out.println(dub1 / dub2);
 ```
 * Casting, specifically for Truncating or Rounding
+// changing dub1 from a double to an integer, it truncates the decimal.
 ```
     double dub1 = 9.999;
     int int1 = (int)dub1;
 ```
 * Wrapper Classes, why wrap int, double
+// this specifies the variable type. in this situation it is specifying an integer
 ```
     ArrayList<Integer> factor1 = factor(this.num1);
 ```
@@ -34,6 +38,8 @@ myString = myString.concat(" Hate is too great a burden to bear.");
 System.out.println(myString);
 ```
 * Math class, specifically Random usage
+// Math is an import
+// we use the random function from math package
 ```
     double random = Math.random();
 import java.lang.Math; //importing Math class in Java
@@ -51,6 +57,9 @@ class MyClass {
 }
 ```
 * Compound Boolean Expression
+// using and requires both booleans to be true/false
+// using or requires atleast 1 to be true/false
+
 ```
 public class TestNum
 {
@@ -87,6 +96,8 @@ public class Test1
 }
 ```
 * Comparing Numbers
+//an if condition statemant 
+// we use the a==b parameter because a=b would set a=b and not compare them
 ```
 public class SimpleTesting{ 
     public static void main(String[] args) {
@@ -99,6 +110,7 @@ public class SimpleTesting{
 }
 ```
 * Comparing Strings
+// . equals allows us to compare strings like == does with numbers
 ```
 class Teststringcomparison{  
  public static void main(String args[]){  
@@ -111,6 +123,9 @@ class Teststringcomparison{
 }  
 ```
 * Comparing Objects
+// we created a new double and long variable
+// we use the equals method to compare the numbers
+// since x and y are both different numbers, it  will compare what the first print statement
 ```
 public class ObjectComparisonExample  
 {  
@@ -127,6 +142,7 @@ System.out.println("Objects are equal, hence it returns " + x.equals(123.45555))
 }  
 ```
 * for loop, enhanced for loop
+// enhanced for loop makes it easier in java to iterate over a list (enhanced for loop is more similar to the for loop in python)
 ```
     for (int i = 0; i < array.length; i++) {
         System.out.println(array[i]);
@@ -136,6 +152,7 @@ System.out.println("Objects are equal, hence it returns " + x.equals(123.45555))
 }
 ```
 * while loop versus do while loop
+//do while loops always iterates at least once, while a while loop does not 
 ```
    while (count < 11) {
         System.out.println("Count is: " + count);
@@ -144,9 +161,10 @@ System.out.println("Objects are equal, hence it returns " + x.equals(123.45555))
     do {
         System.out.println("Count is: " + count);
         count++;
-    } while (count < 11);
+    } while (count < 10);
 ```
 * nested loops
+//a nested loop is a loop within a loop
 ```
 int weeks = 3;
     int days = 7;
@@ -161,11 +179,13 @@ int weeks = 3;
       }
 ```
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+//Big O notation is how many times a loop will iterate, the big o in this situation is n because it iterates n times
 ```
     for (int i=0 ;i<n; i++){
     - big o = n
 ```
 * Creating a Class, describe Naming Conventions
+//we define our variables then create a constructor to create a class
 ```
 public class method_for gcf{
 
@@ -183,6 +203,7 @@ public class method_for gcf{
     }
 ```
 * Constructor, describe why there is no return
+//Constructor lets us initialize the class, there is no return because it initializes and is not a method
 ```
 //constructor
 public method_for(int num1, int num2) {
@@ -192,6 +213,7 @@ public method_for(int num1, int num2) {
 }
 ```
 * Accessor methods, relationship to getter
+//returns a private variable
 ```
 @Getter does the accessor methods automatically
 
@@ -200,6 +222,7 @@ public method_for(int num1, int num2) {
     }
 ```
 * Mutator methods, relationship to setter, describe void return type
+//changes a class variable there is no void because it does not return a value, instead it mutates the class
 ```
    @Setter does mutator method automatically
 
@@ -208,12 +231,14 @@ public method_for(int num1, int num2) {
     }
 ```
 * Static variables, Class variables
+//Variables used in the class
 ```
     private String article_name;
     private int rating;
     private int review_total;
 ```
 * Static methods, Class methods
+//Class method is a function within a class, it gives a class functionality
 ```
 public double avg(){
         //create sum variable
@@ -228,27 +253,29 @@ public double avg(){
 }
 ```
 * this Keyword
+//this.values uses the values variable from the constructor, not the method
 ```
-    public average(int[] values){
         this.values = values;
-    }
 ```
 * main method, tester methods
+//a class cannot be run by it self, a static void main is neccesary to create an object from a class and test it.
 ```
     public static void main(String[] args){
         System.out.println("Hello World!");
     }
 ```
 * Inheritance, extends
+//Subclasses (child) inherit attributes from the parent class, if the parent class had a method called "function" the sublcass will also have an identical method witht the same name
 ```
 public class method_for extends gcf{
 ```
 * Subclass constructor, super Keyword
+//subclasses use super to inherit variables from the parent class instead of a traditional constructor
 ```
     super(int num1, int num2);
 ```
 * Overloading a method, same name different parameters
-```
+//allows a funciton to be used with different data types
     public int multiply(int x, int y){
         return x * y;
     }
@@ -258,6 +285,7 @@ public class method_for extends gcf{
     }
 ```
 * Overriding a method, same signature of a method
+//Allows a subclass (child) to change the function of a method from the parent class
 ```
     @Override
     //a recursive function runs itself until its base case is reached
@@ -273,6 +301,7 @@ public class method_for extends gcf{
     }
 ```
 * Abstract Class, Abstract Method
+Class that cannot be called by itself, it gives attributes to sublcasses that can be called
 ```
 package com.example.sping_portfolio.Minilab.Minilab4.Dylan;
 
@@ -314,6 +343,7 @@ abstract class gcf {
 }
 ```
 * Object superclass methods: toString(), compare(), clone()
+//functions that can be performed on variables, toString changes int number into String number temporarily 
 ```
 public static void main(String[] args){
     int number = 20;
@@ -360,6 +390,8 @@ Animal dogAnimal = new Dog();
 dogAnimal.makeNoise();
 ```
 * Polymorphism: any of overloading, overriding, late binding
+//An abstract class has multiple ways to do a function, in this case we use for while, and recursive loops to find a gcf
+//The output and purpose is the same, however 
 ```
     @Override
         //a recursive function runs itself until its base case is reached
