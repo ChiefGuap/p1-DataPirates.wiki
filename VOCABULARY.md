@@ -28,6 +28,24 @@ class MyClass {
 }
 ```
 * Compound Boolean Expression
+```
+public class TestNum
+{
+   public static void main(String[] args)
+   {
+     int score = 10; 
+     if (score < 0 || score > 100)
+     {
+         System.out.println("Score has an illegal value.");
+     }
+     if (score >= 0 && score <= 100)
+     {
+         System.out.println("Score is in the range 0-100");
+     }
+
+   }
+}
+```
 * Truth Tables
 * De Morgan's Law
 * Comparing Numbers
