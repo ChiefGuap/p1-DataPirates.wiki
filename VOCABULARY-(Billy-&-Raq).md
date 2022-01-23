@@ -231,11 +231,17 @@ public method_for(int num1, int num2) {
     }
 ```
 * Static variables, Class variables
-* //Variables used in the class
+* //Class variables: variables used in the class
 ```
     private String article_name;
     private int rating;
     private int review_total;
+```
+* //Static variables: variables that are not exclusive to a class
+```
+    static String article_name;
+    static int rating;
+    static int review_total
 ```
 * Static methods, Class methods
 *//Static method is a function that does not need to have an object created in a class
