@@ -240,15 +240,15 @@ public method_for(int num1, int num2) {
 * Static methods, Class methods
 * //Class method is a function within a class, it gives a class functionality
 ```
-public double avg(){
+public static void avg avg(double values){
         //create sum variable
         double valsum = 0;
         //sum of array
-        for (int x = 0; x<this.values.length; x++){
+        for (int x = 0; x<values.length; x++){
             valsum += this.values[x];
         }
-        double valavg = valsum/this.values.length;
-        return valavg;
+        double valavg = valsum/values.length;
+        System.out.println(valavg.toString());
     }
 }
 ```
