@@ -48,6 +48,15 @@
     }
 ```
 * Static variables, Class variables
+```
+    //Static
+    static String testString;
+    static int testInt;
+
+    //Class
+    private String testString;
+    private int testInt;
+```
 * Static methods, Class methods
 ```
     //Static
@@ -91,7 +100,6 @@ public class method_for extends factorial{
     public factorial{
         super(number);
     }
-
 ```
 * Overloading a method, same name different parameters
 ```
