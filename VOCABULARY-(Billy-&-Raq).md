@@ -238,6 +238,20 @@ public method_for(int num1, int num2) {
     private int review_total;
 ```
 * Static methods, Class methods
+*//Static method is a function that does not need to have an object created in a class
+```
+public static void avg avg(){
+        //create sum variable
+        double valsum = 0;
+        //sum of array
+        for (int x = 0; x<this.values.length; x++){
+            valsum += this.values[x];
+        }
+        double valavg = valsum/this.values.length;
+        return valavg;
+    }
+}
+```
 * //Class method is a function within a class, it gives a class functionality
 ```
 public static void avg avg(double values){
@@ -245,7 +259,7 @@ public static void avg avg(double values){
         double valsum = 0;
         //sum of array
         for (int x = 0; x<values.length; x++){
-            valsum += this.values[x];
+            valsum += values[x];
         }
         double valavg = valsum/values.length;
         System.out.println(valavg.toString());
