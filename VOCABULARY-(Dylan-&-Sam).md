@@ -69,6 +69,7 @@ public class TestNum
 }
 ```
 * Truth Tables
+
 ![tt](https://www.realdigital.org/img/228d4788d26e286b5706f6d644ddee8b.svg)
 * De Morgan's Law
 ```
