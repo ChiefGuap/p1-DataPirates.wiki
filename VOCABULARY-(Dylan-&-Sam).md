@@ -138,16 +138,16 @@ System.out.println("Equal, return:" + x.equals(22.22));
 ```
 * nested loops
 ```
-int weeks = 3;
-    int days = 7;
+int num1 = 8;
+    int num2 = 10;
 
-    // outer loop prints weeks
-    for (int i = 1; i <= weeks; ++i) {
-      System.out.println("Week: " + i);
+    // outer loop prints num1
+    for (int i = 1; i <= num1; ++i) {
+      System.out.println("Num1: " + i);
 
-      // inner loop prints days
-      for (int j = 1; j <= days; ++j) {
-        System.out.println("  Day: " + j);
+      // inner loop prints num2
+      for (int j = 1; j <= num2; ++j) {
+        System.out.println("Num2: " + j);
       }
 ```
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
