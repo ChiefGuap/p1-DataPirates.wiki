@@ -299,8 +299,8 @@ public static void main(String[] args){
 ```
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 ```
-    gcfList.add(new method_for(num1, num2));
-    gcfList.add(new method_while(num1, num2));
+    factorial fact_for = new method_for(num1, num2);
+    factorial fact_while = new method_while(num1, num2);
 ```
 * Polymorphism: any of overloading, overriding, late binding
 ```
