@@ -24,7 +24,7 @@
 ```
 * Wrapper Classes, why wrap int, double
 ```
-    public int test;
+    ArrayList<Integer> factor1 = factor(this.num1);
 ```
 * Concatenation, rules on mixed type Concatenation
 ```
@@ -69,7 +69,7 @@ public class TestNum
 }
 ```
 * Truth Tables
-![tt}(https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.realdigital.org%2Fdoc%2Fe127ebfa82dbc904b5c0dac5d1adce8e&psig=AOvVaw0qOY__Gr-VnDo7nzwqMq-H&ust=1643091056605000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCNCIh6_dyfUCFQAAAAAdAAAAABAJ)
+![tt](https://www.realdigital.org/img/228d4788d26e286b5706f6d644ddee8b.svg)
 * De Morgan's Law
 ```
 public class Test1
