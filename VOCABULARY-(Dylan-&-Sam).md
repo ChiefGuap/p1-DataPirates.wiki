@@ -34,20 +34,13 @@ System.out.println(testString);
 ```
 * Math class, specifically Random usage
 ```
-    double random = Math.random();
-import java.lang.Math;
-class testClass {
-  int randomRange(int min, int max){  
-
-    int range = (max - min) + 1;     
-    return (int)(Math.random() * range) + min;
-  }  
-  public static void main( String args[] ) {
-    testClass obj1=new testClass();    
-    int random=obj1.randomRange(1,100); 
-    System.out.println(random);
-  }
-}
+class mathClass { 
+  public static void main(String args[]) 
+  { 
+    double rand = Math.random();
+    System.out.println("Random Number: " + rand);
+  } 
+} 
 ```
 * Compound Boolean Expression
 ```
