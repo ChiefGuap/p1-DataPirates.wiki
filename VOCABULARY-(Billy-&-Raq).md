@@ -28,7 +28,7 @@
 * Wrapper Classes, why wrap int, double
 * // this specifies the variable type. in this situation it is specifying an integer
 ```
-    ArrayList<Integer> factor1 = factor(this.num1);
+    public int test;
 ```
 * Concatenation, rules on mixed type Concatenation
 * // This method acts on the first string and then takes the string to combine as a parameter:
