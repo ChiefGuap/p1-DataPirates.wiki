@@ -108,8 +108,8 @@ public class comparisonTest
 {  
 public static void main(String[] args)   
 {     
-Double x = new Double(22.22);  
-Long y = new Long(12345);   
+double x = new double(22.22);  
+int y = new int(12345);   
 System.out.println("Not equal, return:" + x.equals(y));  
 System.out.println("Equal, return:" + x.equals(22.22));  
 }  
