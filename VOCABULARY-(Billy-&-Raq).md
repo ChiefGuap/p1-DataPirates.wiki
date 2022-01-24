@@ -31,8 +31,8 @@
     ArrayList<Integer> factor1 = factor(this.num1);
 ```
 * Concatenation, rules on mixed type Concatenation
-```
 * // This method acts on the first string and then takes the string to combine as a parameter:
+```
 String myString = " I have decided to stick with love.;
 myString = myString.concat(" Hate is too great a burden to bear.");
 System.out.println(myString);
@@ -58,7 +58,7 @@ class MyClass {
 ```
 * Compound Boolean Expression
 * // using and requires both booleans to be true/false
-* // using or requires atleast 1 to be true/false
+* // using or requires at least 1 to be true/false
 
 ```
 public class TestNum
@@ -82,9 +82,10 @@ public class TestNum
 * Truth Tables
 ![truth tables](https://github.com/ChiefGuap/p1-DataPirates/blob/master/src/main/resources/static/images/truth%20tables.png)
 * De Morgan's Law
+* // They show how to handle the negation of a complex conditional, which is a conditional statement with more than one condition joined by an and (&&) or or (||), such as (x < 3) && (y > 2).
 ```
 public class Test1
-* // They show how to handle the negation of a complex conditional, which is a conditional statement with more than one condition joined by an and (&&) or or (||), such as (x < 3) && (y > 2).
+
 {
    public static void main(String[] args)
    {
