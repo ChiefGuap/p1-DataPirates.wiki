@@ -1,15 +1,15 @@
-# FRQ1
+## FRQ1 Primitive Types
 
-# FRQ2
+## FRQ2 Using Objects
 
-# FRQ3
+## FRQ3 Boolean Expressions and if Statements
  
-# FRQ4
+## FRQ4 Iteration
 
-# FRQ5
+## FRQ5 Writing Classes
 
-# FRQ6
+## FRQ6 Array
 
-# FRQ7
+## FRQ7 ArrayList
 
-# FRQ8
+## FRQ8 2D Array
