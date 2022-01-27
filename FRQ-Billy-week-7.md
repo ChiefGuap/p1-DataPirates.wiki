@@ -1,5 +1,3 @@
-## FRQ1 Primitive Types
-
 ## FRQ2 Using Objects
 
 ## FRQ3 Boolean Expressions and if Statements
