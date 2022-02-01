@@ -1,4 +1,4 @@
-
+[Replit Code Link](https://replit.com/@ChiefGuap/Practice-LOL#Main.java)
 
 ## FRQ2 Using Objects
   // creating class lightsequence 
