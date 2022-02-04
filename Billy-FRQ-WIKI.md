@@ -158,11 +158,15 @@ public class frq5 {
 - 
 - 
 - 
+```
 
+```
 ## FRQ9
--
--
--
+- Class named PictureBoo
+- using extend feature to pull data from a different class called book
+- then uses the super. feature to pull data from class Book which is in another file
+- this prints the sentence the college board wanted
+
 ```
 public class PictureBook extends Book {
 	private String illustrator;
