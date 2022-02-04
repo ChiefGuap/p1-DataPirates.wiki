@@ -1,5 +1,8 @@
 [Replit Code Link](https://replit.com/@ChiefGuap/Practice-LOL#Main.java)
 
+# How to run the FRQ's
+- We have a menu that lets the user select which FRQ they want to run. When the user enters a specific number given, that Frq will run.
+
 ## FRQ2 Using Objects
   // creating class lightsequence 
   // create variable called string sequence
