@@ -4,6 +4,7 @@
 - We have a menu that lets the user select which FRQ they want to run. When the user enters a specific number given, that Frq will run.
 
 # About Each FRQ
+- Though process of the FRQ's with the Code Snippets
 
 ## FRQ2 Using Objects
 - We created Objects and Initialized them in this FRQ. Difficulty level = easy
