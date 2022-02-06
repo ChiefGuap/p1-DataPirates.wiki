@@ -20,6 +20,25 @@ String resultSeq = GradShow.insertSegment("1111 1111", 4);
 ```
 
 ## FRQ3 Boolean Expressions and if Statements
+- If statement requires condition to be in parenthesis (differs from python where it doesn't)
+- Only runs if condition is fulfilled
+```
+if (this.rsvp == true) {
+ ...
+}
+```
+- Elif from python is else if in java
+- Only runs if condition is fulfilled and previous if statements are not fulfilled
+```
+else if (this.selection == 2) {
+ ...
+}
+```
+- Else is identical to python, with brackets instead of a colon
+else {
+- Runs if all if or else if statements are not fulfilled
+ ...
+}
 
 ## FRQ4 Iteration
 - While loop (Repeats until a condition is met)
@@ -79,6 +98,14 @@ possibleNames.add("test");
 ```
 
 ## FRQ8 2D Array
+- 2d Array notation for calling a value: 2dAray[x][y]
+```
+plot = farmPlots[i][j];
+```
+- Declare compound boolean variable
+```
+private frq8[][] farmPlots;
+```
 
 ## FRQ9 Inheritance
 - Subclass (child) extends main (parent) class
