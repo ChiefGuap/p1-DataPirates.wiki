@@ -155,10 +155,24 @@ public class frq5 {
         usedNames.add("test2");
 ```
 ## FRQ8 2D Array
-- 
-- 
-- 
+- this is a prime example of how to use 2d arrays
+- defining the p#
+- insterting into 2d arrays [][]
 ```
+  public static void main(String[] args) {
+    frq8 p1 = new frq8("corn", 20);
+    frq8 p2 = new frq8("corn", 30); 
+    frq8 p3 = new frq8("peas", 10);
+    frq8 p4 = new frq8("peas", 30);
+    frq8 p5 = new frq8("corn", 40);
+    frq8 p6 = new frq8("corn", 62);
+    frq8 p7 = new frq8("wheat", 10);
+    frq8 p8 = new frq8("corn", 50);
+    frq8 p9 = new frq8("rice", 30);
+    frq8 p10 = new frq8("corn", 55);
+    frq8 p11 = new frq8("corn", 30);
+    frq8 p12 = new frq8("peas", 30);
+    frq8[][] plots = { { p1, p2, p3 }, { p4, p5, p6 }, { p7, p8, p9 }, { p10, p11, p12 } };
 
 ```
 ## FRQ9
@@ -191,9 +205,8 @@ public class PictureBook extends Book {
 
 
 ## FRQ10
--
--
--
+- gcf method returns the greatest common factor
+- 
 
 ```
     public static String reduceFraction(int numerator, int denominator){
