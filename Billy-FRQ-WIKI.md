@@ -1,7 +1,8 @@
 # How to run FRQ's
 
-- Use the [Replit link](https://replit.com/@sexybakas/FRQs) to access the FRQ's.
+- Use the [Replit link](https://replit.com/@WilliamCherres/frq-all-of-them#Main.java) to access the FRQ's.
 - We have a menu that lets the user select which FRQ they want to run. When the user enters a specific number given, that Frq will run.
+- The frq's with user input are 6 (ing) and 10 (gcf)
 
 # About Each FRQ
 - Though process of the FRQ's with the Code Snippets
