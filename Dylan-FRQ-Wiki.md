@@ -77,8 +77,46 @@ import java.util.ArrayList;
 ArrayList<String> possibleNames = new ArrayList<String>();
 possibleNames.add("test");
 ```
+
 ## FRQ8 2D Array
 
 ## FRQ9 Inheritance
+- Subclass (child) extends main (parent) class
+```
+public class frq9_sub extends frq9 {
+ ...
+}
+```
+- Super allows subclass to refer to parent class (variables, methods, etc)
+```
+super(title, author);
+```
+- Subclass inherits attributes from main class
+```
+public class frq9_sub extends frq9 {
+    private String illustrator;
+
+    public frq9_sub(String title, String author, String illustrator) {
+        super(title, author);
+        this.illustrator = illustrator;
+    }
+```
 
 ## FRQ10 Recursion
+- Recursive function calls itself until condition is met
+```
+public class frq9_sub extends frq9 {
+    private String illustrator;
+
+    public frq9_sub(String title, String author, String illustrator) {
+        super(title, author);
+        this.illustrator = illustrator;
+    }
+```
+- Condition is called a "base case"
+```
+int temp = x % y;
+if(temp == 0){
+ return y;
+}
+```
