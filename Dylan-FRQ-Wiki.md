@@ -35,10 +35,12 @@ else if (this.selection == 2) {
 }
 ```
 - Else is identical to python, with brackets instead of a colon
+```
 else {
 - Runs if all if or else if statements are not fulfilled
  ...
 }
+```
 
 ## FRQ4 Iteration
 - While loop (Repeats until a condition is met)
