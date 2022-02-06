@@ -1,4 +1,5 @@
 # How to run FRQ's
+[VIDEO TUTORIAL](https://www.youtube.com/watch?v=nk-EiWdMpKI) on how to run the frq's
 
 - Use the [Replit link](https://replit.com/@WilliamCherres/frq-all-of-them#Main.java) to access the FRQ's.
 - We have a menu that lets the user select which FRQ they want to run. When the user enters a specific number given, that Frq will run.
