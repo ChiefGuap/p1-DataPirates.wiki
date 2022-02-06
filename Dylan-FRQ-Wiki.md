@@ -105,13 +105,17 @@ public class frq9_sub extends frq9 {
 ## FRQ10 Recursion
 - Recursive function calls itself until condition is met
 ```
-public class frq9_sub extends frq9 {
-    private String illustrator;
+public static int gcf(int x, int y){
 
-    public frq9_sub(String title, String author, String illustrator) {
-        super(title, author);
-        this.illustrator = illustrator;
+        int temp = x % y;
+        if(temp == 0){
+            return y;
+        }
+        else{
+            return gcf(y, temp);
+        }
     }
+
 ```
 - Condition is called a "base case"
 ```
