@@ -1,7 +1,7 @@
 # How to run
 [Video for how to run](https://drive.google.com/file/d/1gEjOgxHrNZ41bC8mfAiRQo-5rZYXbgOP/view?usp=sharing)
 
-- [Link to Repl.it with all FRQs](https://replit.com/@SamKoenig/Sam-FRQs#Main.java)
+- [Link to Repl.it with all FRQs](https://replit.com/@SamKoenig/Sam-FRQs#Main.java) (also embedded on my individual page)
 - Click RUN to run FRQ menu or click the file icon on the left to view code
 
 # FRQ Reflections
