@@ -2,11 +2,11 @@
 [VIDEO TUTORIAL](https://www.youtube.com/watch?v=nk-EiWdMpKI) 
 
 - You can access the code through our website under the raq_frq tab [code link](https://movietalk.nighthawkcodingsociety.com/raq_frq) to access the FRQ's.
-- Our code is ran through a menu in which it will prompt the user to type in which frq they want to see displayed on the screen to them. We have created separate files for all the Frq's and connected them all through the main.java file so they can all run from one place and give an output for the desired asked FRQ. 
-- The frq's with user input are 6 (ing) and 10 (gcf)
+- Our code is run through a menu in which it will prompt the user to type in which frq they want to see displayed on the screen to them. We have created separate files for all the Frq's and connected them all through the main.java file so they can all run from one place and give an output for the desired asked FRQ. 
+- The FRC's with user input area 6 (ing) and 10 (GCF)
 
-# Overivew and Revoew of Each FRQ (Units 2-10)
-- Though process of the FRQ's with the Code Snippets
+# Overivew and Review of Each FRQ (Units 2-10)
+- Though the process of the FRQ's with the Code Snippets
 
 ## FRQ2 Using Objects
 - We created Objects and Initialized them in this FRQ. Difficulty level = easy
@@ -101,9 +101,8 @@ class frq2 {
 ```
 
 ## FRQ5 Writing Classes
-- This Frq is about... you guessed it. Writing classes
-- I already knew how to write classes
-- This was a good practice for me to write clasess
+- This was a good practice for me to write classes
+-This Frq was about writing classes and through trimesters one and two, Mr. Mortensen has given a lot of practice with writing classes and the fundamentals of how to write a class in Java
 
 public class frq5 {
 
@@ -126,7 +125,7 @@ public class frq5 {
 
 ## FRQ6 Array
 - In this FRQ we dealt with Arrays
-- Alot of this was review from last trimester 
+- A lot of this was reviewed from the last trimester 
 - Because of the TTP days and your lectures I think this came easier
 - This is why my team and I did the user input 
 
