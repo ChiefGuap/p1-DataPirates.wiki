@@ -23,7 +23,7 @@
 
 ## FRQ2 Using Objects
 - We created Objects and Initialized them in this FRQ. Difficulty level = easy
-```
+```Java
 class frq2 {
   // creating class lightsequence 
   // create variable called string sequence
@@ -64,7 +64,7 @@ class frq2 {
 -When it came to the user input part, it was very hard to do at first, but through the help of our classmates and peers, we were able to finish it. 
 - Luckily we had Morts code
 
-      ```   // starting coordinates
+      ```Java   // starting coordinates
         const x = width*.5 ;
         const y = height*.5 - unit*4;
         // length of sides is 4 units
@@ -86,7 +86,7 @@ class frq2 {
 - My team helped me this that part
 - For me, this was one of the harder FRQ's to accomplish as the key concept of the unit was hard to grasp and the question that was asked was very confusing to follow for me. 
 
-```
+```Java
         while (round <= maxRounds && p1coins >= 3 && p2coins >= 3) {
             p1spend = getPlayer1Move(); // no parameter for this one
             p2spend = getPlayer2Move(round); // round number included
@@ -139,7 +139,7 @@ public class frq5 {
 ## FRQ6 Array
 - In this Frq, it was mainly focused on taking a string of the words and finding the words that end with -ing. Overall, this was one of the easier frq's if not the easiest FRQ. Since we are creating an array list and using a for loop to check through each word to see if it ends with ing, it was very easy to code. Overall, adding the system. scanner and importing that class helped create the user input needed for this FRQ! This was a fun problem to solve and it was good practice for the AP Test! 
 
- ``` list.add(userWord); 
+ ```Java list.add(userWord); 
     list.add(userWord2); 
     list.add("Hellow");
     list.add("LeBron");
@@ -155,7 +155,7 @@ public class frq5 {
 - this makes it so we are retrieving letters and not numbers
 - then we do the additional feature which adds test 1-3 to the array list
 
-```
+```Java
   public static void main(String[] args){
         ArrayList<String> possibleNames = new ArrayList<String>();
         possibleNames.add("test");
@@ -171,7 +171,7 @@ public class frq5 {
 - defining the p#
 - inserting into 2d arrays [][]
 - This is one of the harder frq's as it was hard to grasp the idea of 2-D arrays and how they work 
-```
+```Java
   public static void main(String[] args) {
     frq8 p1 = new frq8("corn", 20);
     frq8 p2 = new frq8("corn", 30); 
@@ -194,7 +194,7 @@ public class frq5 {
 - then uses the super. feature to pull data from class Book which is in another file
 - this prints the sentence the college board wanted
 
-```
+```Java
 public class PictureBook extends Book {
 	private String illustrator;
 	
@@ -221,7 +221,7 @@ public class PictureBook extends Book {
 - gcf method returns the greatest common factor
 - This is a math program in which it takes the user input and takes 2 numbers from the user and outputs the GCF of both numbers. Honestly a cool function. W moment in the chat guys. #GuapOnTop
 
-```
+```Java
     public static String reduceFraction(int numerator, int denominator){
         String returnValue = "";
         if(numerator % denominator == 0){
