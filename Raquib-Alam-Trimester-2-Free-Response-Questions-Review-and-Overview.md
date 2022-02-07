@@ -124,7 +124,7 @@ public class frq5 {
 	}
 
 ## FRQ6 Array
--In this Frq, it was mainly focused on taking a string of the words and finding the words that end with -ing. Overall, this was one of the easier frq's if not the easiest FRQ. Since, we are creating an array list and using a for loop to check through each word to see if it ends with ing, it was very easy to code. Overall, adding []
+- In this Frq, it was mainly focused on taking a string of the words and finding the words that end with -ing. Overall, this was one of the easier frq's if not the easiest FRQ. Since we are creating an array list and using a for loop to check through each word to see if it ends with ing, it was very easy to code. Overall, adding the system. scanner and importing that class helped create the user input needed for this FRQ! This was a fun problem to solve and it was good practice for the AP Test! 
 
  ``` list.add(userWord); 
     list.add(userWord2); 
@@ -140,7 +140,7 @@ public class frq5 {
 - This was about adding to an array list
 - we specify the array values as strings
 - this makes it so we are retrieving letters and not numbers
-- then we do the add feature which adds test 1-3 to the array list
+- then we do the additional feature which adds test 1-3 to the array list
 
 ```
   public static void main(String[] args){
@@ -156,7 +156,8 @@ public class frq5 {
 ## FRQ8 2D Array
 - this is a prime example of how to use 2d arrays
 - defining the p#
-- insterting into 2d arrays [][]
+- inserting into 2d arrays [][]
+- This is one of the harder frq's as it was hard to grasp the idea of 2-D arrays and how they work 
 ```
   public static void main(String[] args) {
     frq8 p1 = new frq8("corn", 20);
