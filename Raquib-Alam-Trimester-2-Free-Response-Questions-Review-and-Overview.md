@@ -7,6 +7,19 @@
 
 # Overivew and Review of Each FRQ (Units 2-10)
 - Though the process of the FRQ's with the Code Snippets
+<details>
+<summary>Tangibles</summary>
+
+<li> <a href="https://youtu.be/6EiPpLRBRcE">1 minute video</a> </li>
+
+<li> <a href="https://movietalk.nighthawkcodingsociety.com/raq_frq">FRQ location in deployed website</a> </li>
+
+<li> <a href="https://replit.com/@ChiefGuap/frqs#Main.java">Replit</a> </li>
+
+<li> <a href="https://github.com/ChiefGuap/p1-DataPirates/wiki/Raquib-Alam-Trimester-2-Free-Response-Questions-Review-and-Overview">wiki</a> </li>
+
+<li> <a href="https://github.com/ChiefGuap/FRQ-s-for-AP-Computer-Science-A/tree/main">frq Github Source</a> </li>
+</details>
 
 ## FRQ2 Using Objects
 - We created Objects and Initialized them in this FRQ. Difficulty level = easy
@@ -206,7 +219,7 @@ public class PictureBook extends Book {
 
 ## FRQ10
 - gcf method returns the greatest common factor
-- 
+- This is a math program in which it takes the user input and takes 2 numbers from the user and outputs the GCF of both numbers. Honestly a cool function. W moment in the chat guys. #GuapOnTop
 
 ```
     public static String reduceFraction(int numerator, int denominator){
