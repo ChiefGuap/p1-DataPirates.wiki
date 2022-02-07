@@ -124,10 +124,7 @@ public class frq5 {
 	}
 
 ## FRQ6 Array
-- In this FRQ we dealt with Arrays
-- A lot of this was reviewed from the last trimester 
-- Because of the TTP days and your lectures I think this came easier
-- This is why my team and I did the user input 
+-In this Frq, it was mainly focused on taking a string of the words and finding the words that end with -ing. Overall, this was one of the easier frq's if not the easiest FRQ. Since, we are creating an array list and using a for loop to check through each word to see if it ends with ing, it was very easy to code. Overall, adding []
 
  ``` list.add(userWord); 
     list.add(userWord2); 
