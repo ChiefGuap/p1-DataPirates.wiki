@@ -1,3 +1,5 @@
 # Search function embedded into the website
 
-- ![billy](https://github.com/ChiefGuap/p1-DataPirates/commit/1cb174f9151d71d703148123f0a947efb1b26715)
+- connect the search bar to the iframe
+
+- ![searchbar tangible](https://github.com/ChiefGuap/p1-DataPirates/blob/master/src/main/resources/static/images/Screen%20Shot%202022-02-10%20at%208.27.04%20AM.png?raw=true)
