@@ -1,5 +1,5 @@
 # Search function embedded into the website
-
-- connect the search bar to the iframe
+- this feature allows the user to search any part of the website through a google search engine
+- needs to now connect the search bar to the iframe
 
 - ![searchbar tangible](https://github.com/ChiefGuap/p1-DataPirates/blob/master/src/main/resources/static/images/Screen%20Shot%202022-02-10%20at%208.27.04%20AM.png?raw=true)
