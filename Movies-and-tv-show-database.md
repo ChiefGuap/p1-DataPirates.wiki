@@ -1,4 +1,5 @@
 # Movies and tv show database
+## this demonstrates our  complete MVC package through our database
 
 **this is the Database repository**
 - model part
